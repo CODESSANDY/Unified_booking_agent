@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Unified Booking Agent</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Icons & Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+
+    {% load static %}
+    <link rel="stylesheet" href="{% static '/style.css' %}">
+</head>
+<body>
+
+<div class="container">
+
+    <!-- HEADER -->
+    <header>
+        <h1 class="logo"><span>Unified Booking Agent</span></h1>
+        <p class="tagline">
+            Intelligent hotel & flight recommendation engine
+        </p>
+    </header>
+
+    <!-- HOTEL SEARCH -->
+    <section class="search-section">
+        <div class="search-container">
+            <input id="cityInput" class="search-input" placeholder="Search hotels in Paris, London, New York">
+            <button class="search-btn" id="searchBtn">
+                <i class="fas fa-hotel"></i> Find Hotels
+            </button>
+        </div>
+    </section>
+
+    <!-- FLIGHT SEARCH -->
+    <section class="search-section">
+        <div class="search-container">
+            <input id="from" class="search-input" placeholder="From (JFK)">
+            <input id="to" class="search-input" placeholder="To (LHR)">
+            <input id="date" type="date" class="search-input">
+            <button class="search-btn" onclick="fetchFlights()">
+                <i class="fas fa-plane"></i> Find Flights
+            </button>
+        </div>
+    </section>
+
+    <!-- RESULTS -->
+    <div class="content">
+
+        <!-- HOTELS -->
+        <div>
+            <h2 class="section-title">Available Hotels</h2>
+            <div id="hotels"></div>
+        </div>
+
+        <!-- FLIGHTS -->
+        <div>
+            <h2 class="section-title">Available Flights</h2>
+            <div id="flights"></div>
+        </div>
+
+    </div>
+
+    <!-- RECOMMENDER -->
+    <section class="recommender">
+        <h2 class="section-title">Best Recommendation</h2>
+        <div id="recommendation" class="card">
+            <p class="muted">Search hotels and flights to get a recommendation.</p>
+        </div>
+    </section>
+
+</div>
+
+<script src="{% static '/script.js' %}"></script>
+</body>
+</html>

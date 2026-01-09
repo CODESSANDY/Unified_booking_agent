@@ -1,0 +1,101 @@
+# =========================
+# Python / Django
+# =========================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.log
+
+# Django
+*.sqlite3
+db.sqlite3
+local_settings.py
+.env
+.env.*
+.env.local
+.env.dev
+.env.prod
+
+# Django static & media
+/staticfiles/
+media/
+
+# Django migrations cache
+**/migrations/__pycache__/
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.venv/
+env/
+ENV/
+pythonenv*/
+
+# =========================
+# OS / Editor
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# VS Code
+.vscode/
+*.code-workspace
+
+# PyCharm
+.idea/
+*.iml
+
+# =========================
+# Node / Frontend (if added later)
+# =========================
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# =========================
+# API Keys / Secrets
+# =========================
+*.pem
+*.key
+*.crt
+secrets.json
+credentials.json
+
+# =========================
+# Logs & Temp
+# =========================
+*.tmp
+*.swp
+*.swo
+.cache/
+pytest_cache/
+coverage/
+
+# =========================
+# Build / Distribution
+# =========================
+build/
+dist/
+*.egg-info/
+
+# =========================
+# Jupyter / Experiments
+# =========================
+.ipynb_checkpoints/
+
+# =========================
+# SerpAPI / Amadeus / RapidAPI
+# =========================
+*.http
+*.rest
+api_test_*.py
+
+# =========================
+# Deployment
+# =========================
+gunicorn.pid
+gunicorn.sock
